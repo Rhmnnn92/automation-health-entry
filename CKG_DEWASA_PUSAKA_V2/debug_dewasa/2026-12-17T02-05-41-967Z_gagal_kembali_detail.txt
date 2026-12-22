@@ -1,0 +1,45 @@
+URL: https://sehatindonesiaku.kemkes.go.id/ckg-pelayanan/detail-pemeriksaan?_d=eyJlIjoiZzdYRnNraXQrSVk3ZDNHUlpBUUsxa0ovTHlTNFMwdW1GZGxLUDdBcENaazJRR1RBZUI1NlFyL2d2QnVwMmQxYTA1ZkN5aVpSVC9TMVl3cWlYQ0hNZ1crYzZENEkzcnpFTmJ5dnJ6Z3MiLCJpdiI6IkpralRPN3dScUVuYTNqdEgiLCJlayI6ImxMYThYdFo4WHRZTERyelVoTHoybDNHR3YxdzVYUmw2VnNKRWFyMmttTVlBSllmSngrTUdaNHprWkEzNitCYWtiSDBJbEN6UlFSNTFyU3hQYll4QjF4S2ZEVkg1YVpQTlFmSVh5c0k3a3BrWUd1OEt0cllrUGZQZHY3bFJvaFNjY01qd0RpUEFES2xTWTIzOEltdG1sWWJCZzQrcmMrTnVkUmtqRHpQZG91Y0wxNUJ2Mkg3dy9xcjM3R3VSeFZILy9BdHYxRjY2cmhFSFFDclpkamhPd3R6OHFmT1IreSt0YXIrS21MdTBMZXdZenRzaE5RMGMyUXU4b3hySU9HbUg5ZFpjcGlzb1NEU0U3SGxTb3k3NHd5UTk3TFpwQ0Ewb3llMk9DbGVFLzhJVXlGMTlvS3ZhSUNhY1ZTNGYxS0xnczJIZ0tFN1hraEZFWFJXeHFsS3NBdz09IiwiayI6InhBNHdGQ3RQdm0ifQ%253D%253D-98sec11-rowfrm000199
+
+CKG Umum
+CKG Sekolah
+Tatalaksana
+Klaster 2
+Klaster 3
+Klaster 4
+Ganti Password
+Ketentuan umum dan Kebijakan privasi
+Pusat Bantuan
+Keluar
+Feby Renaldi Adiwijaya
+Puskesmas Pagerageung
+Cek Kesehatan Gratis
+Tanggal Pemeriksaan
+Selesaikan Layanan
+Mulai Tatalaksana
+Detail Data
+NIK
+(Belum Diketahui)
+Tanggal Lahir
+Umur Saat Pemeriksaan
+0 Tahun 0 Hari
+Jenis Kelamin
+Nama Ibu/Wali
+-
+Nomor Tiket
+Pemeriksaan Mandiri
+Version 1.1.0
+Jumlah Pemeriksaan (0/0)
+Layanan
+	
+Status
+	
+Aksi
+Pelayanan oleh Nakes
+Version 1.1.0
+Kirim Rapor (0/3)
+Lihat Rapor
+Panduan Pemeriksaan
+(0/0)
+Layanan
+Status
+Aksi

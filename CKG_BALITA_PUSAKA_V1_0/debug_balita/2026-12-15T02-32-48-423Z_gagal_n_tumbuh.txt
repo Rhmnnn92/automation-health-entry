@@ -1,0 +1,71 @@
+URL: https://sehatindonesiaku.kemkes.go.id/ckg-pelayanan/detail-pemeriksaan?_d=eyJlIjoieWxjWUJaVURrc3pOSU84TEErcWlVVXVEWWdiV1lBdnVUbWtqVXFFMUViVTcxWFRiUFV1Sis0Wm9HRTNiNGJJOVk3OHJCQjRWZXROUVJteWJZYmU4ZzR4cC95cWFxaHJkaEk2ME50NFIiLCJpdiI6IjdEYVI2MnQ5Z3ROL29Wc0EiLCJlayI6IkNzLzIzZWZmLzBEblFHZ1JuczFLangyU3ljZFlyZzZhalNUeFpjc0pJOExzSkhIOWdRRy84WGltR05pNStjbjg0R1dBMlVMWlVUMGFXczhGYTNHTUhsc3EvRlVZTWdMUXptVnZOdVozcHpsMmxOVHFFQm93ZVhBVVFpa2krS0ozNmtJeFN3U09nMWVUbjVEYjdRbTNvdzZKWXdrc29TZlBUVUlmU01IVFE1MXd3V1Z2V0lZVjZIQVZleEd5VmRLcC9rUmp1WXB2clRjd2J1Q0x4VVRVTUJEMFE2ckRpanhDWVNZNW4yVDBGdjJUbGpaM1UvdzBOaFM4TkdIY2tlQnRCbUh2TG81WVFXOWFjVUdiTEZYTkU5RjJZMks4VjE0NG1SMExPdlk3d2M1VkdpeGJqOERNb0JaNnVtdVUrSVcvT1JZaXo0d0dDYjArUmQ5TDBrVjFLZz09IiwiayI6ImpqSW5zNDJGSnAifQ%253D%253D
+
+Cek Kesehatan Gratis
+
+Anda sedang melakukan pelayanan sebagai Puskesmas di Puskesmas Pagerageung. 
+
+Detail Data
+NIK
+Tanggal Lahir
+Umur Saat Pemeriksaan
+Jenis Kelamin
+Nama Ibu/Wali
+Nomor Tiket
+Pemeriksaan Mandiri
+Version 1.1.0
+Jumlah Pemeriksaan (0/0)
+Layanan
+	
+Status
+	
+Aksi
+
+
+	
+	
+
+
+	
+	
+
+
+	
+	
+
+
+	
+	
+
+
+	
+	
+
+
+	
+	
+
+
+	
+	
+
+
+	
+	
+
+
+	
+	
+
+
+	
+	
+Pelayanan oleh Nakes
+Version 1.1.0
+Kirim Rapor (0/3)
+Lihat Rapor
+Panduan Pemeriksaan
+(0/0)
+Layanan
+Status
+Aksi
+Memuat data..

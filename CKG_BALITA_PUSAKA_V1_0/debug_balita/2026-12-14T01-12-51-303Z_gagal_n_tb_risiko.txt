@@ -1,0 +1,47 @@
+URL: https://sehatindonesiaku.kemkes.go.id/profile
+
+CKG Umum
+Cari/Daftarkan Individu
+Pelayanan
+Dashboard Pendaftaran
+Dashboard Kehadiran
+Dashboard Layanan
+Unduh Laporan
+CKG Sekolah
+Tatalaksana
+Klaster 2
+Klaster 3
+Klaster 4
+Ganti Password
+Ketentuan umum dan Kebijakan privasi
+Pusat Bantuan
+Keluar
+Feby Renaldi Adiwijaya
+Puskesmas Pagerageung
+ Profil
+Lengkapi profil dengan mengisi data berikut
+Informasi akun
+WAJIB DIISI
+F
+Feby Renaldi Adiwijaya
+NIK
+3206360103990002
+Email
+frenaldi17@gmail.com
+Kata sandi *******
+Jabatan
+Instansi
+Nomor Handphone/Whatsapp
++62
+Masukkan nomor whatsapp tanpa menggunakan angka 0
+Izin akses
+CKG Umum
+CKG Sekolah
+Tatalaksana
+Klaster 2
+Klaster 3
+Klaster 4
+Sarana Puskesmas
+Notifikasi Whatsapp
+Batal
+Simpan

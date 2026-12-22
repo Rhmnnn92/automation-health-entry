@@ -1,0 +1,10 @@
+URL: chrome-error://chromewebdata/
+
+Press space to play
+
+Try:
+
+Checking the network cables, modem, and router
+Reconnecting to Wi-Fi
+Running Windows Network Diagnostics
+DNS_PROBE_FINISHED_NO_INTERNET

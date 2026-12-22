@@ -1,0 +1,1620 @@
+[
+ {
+  "id": "m_demografi",
+  "kind": "Mandiri",
+  "title": "Demografi Dewasa",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Demografi - Status Perkawinan",
+    "label": "Status perkawinan (WAJIB; juga menentukan jawaban Kanker Leher Rahim)",
+    "type": "select",
+    "options": [
+     "Belum Menikah",
+     "Menikah",
+     "Cerai Mati",
+     "Cerai Hidup"
+    ]
+   },
+   {
+    "key": "Demografi - Disabilitas",
+    "label": "Apakah Anda penyandang disabilitas?",
+    "type": "select",
+    "options": [
+     "Non disabilitas",
+     "Penyandang disabilitas"
+    ]
+   },
+   {
+    "key": "Demografi - Sedang Hamil",
+    "label": "Apakah Anda sedang hamil? (khusus perempuan; kosong = Tidak)",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Demografi - Rencana Menikah",
+    "label": "Apabila belum menikah/status cerai, apakah ada rencana menikah dalam 1 tahun ke depan? (kosong = Tidak)",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m_aktivitas",
+  "kind": "Mandiri",
+  "title": "Tingkat Aktivitas Fisik",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Aktivitas A Rumah Tangga",
+    "label": "A. Aktivitas fisik sedang pada kegiatan rumah tangga/domestik",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Aktivitas A Rumah Tangga - Hari/Minggu",
+    "label": "A. Berapa hari dalam satu minggu",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Aktivitas A Rumah Tangga - Menit/Hari",
+    "label": "A. Dalam satu hari berapa menit",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Aktivitas B Tempat Kerja",
+    "label": "B. Aktivitas fisik sedang di tempat kerja",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Aktivitas B Tempat Kerja - Hari/Minggu",
+    "label": "B. Berapa hari dalam satu minggu",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Aktivitas B Tempat Kerja - Menit/Hari",
+    "label": "B. Dalam satu hari berapa menit",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Aktivitas C Perjalanan",
+    "label": "C. Aktivitas fisik sedang dalam perjalanan",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Aktivitas C Perjalanan - Hari/Minggu",
+    "label": "C. Berapa hari dalam satu minggu",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Aktivitas C Perjalanan - Menit/Hari",
+    "label": "C. Dalam satu hari berapa menit",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Aktivitas D Olahraga Sedang",
+    "label": "D. Olahraga intensitas sedang",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Aktivitas D Olahraga Sedang - Hari/Minggu",
+    "label": "D. Berapa hari dalam satu minggu",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Aktivitas D Olahraga Sedang - Menit/Hari",
+    "label": "D. Dalam satu hari berapa menit",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Aktivitas E Berat di Kerja",
+    "label": "E. Aktivitas fisik intensitas berat di tempat kerja",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Aktivitas E Berat di Kerja - Hari/Minggu",
+    "label": "E. Berapa hari dalam satu minggu",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Aktivitas E Berat di Kerja - Menit/Hari",
+    "label": "E. Dalam satu hari berapa menit",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Aktivitas F Olahraga Berat",
+    "label": "F. Olahraga intensitas berat",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Aktivitas F Olahraga Berat - Hari/Minggu",
+    "label": "F. Berapa hari dalam satu minggu",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Aktivitas F Olahraga Berat - Menit/Hari",
+    "label": "F. Dalam satu hari berapa menit",
+    "type": "number",
+    "options": null
+   }
+  ]
+ },
+ {
+  "id": "m_merokok",
+  "kind": "Mandiri",
+  "title": "Perilaku Merokok",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Merokok - Status Merokok",
+    "label": "Status merokok (WAJIB untuk laki-laki; perempuan boleh kosong = Tidak merokok)",
+    "type": "select",
+    "options": [
+     "Merokok",
+     "Tidak merokok"
+    ]
+   },
+   {
+    "key": "Merokok - Setahun Terakhir",
+    "label": "Apakah Anda merokok dalam setahun terakhir ini?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Merokok - Jenis Rokok",
+    "label": "Jenis rokok yang dikonsumsi",
+    "type": "select",
+    "options": [
+     "Rokok konvensional (rokok putih, filter, kretek, tingwe, dll)",
+     "Rokok elektronik (vape, IQOS, dll)",
+     "Keduanya"
+    ]
+   },
+   {
+    "key": "Merokok - Bungkus Tahun",
+    "label": "Sudah berapa tahun Anda merokok",
+    "type": "select",
+    "options": [
+     "5 bungkus tahun",
+     "20-30 bungkus tahun",
+     ">30 bungkus tahun"
+    ]
+   },
+   {
+    "key": "Merokok - Batang Per Hari",
+    "label": "Rata-rata jumlah batang rokok sehari",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Merokok - Pernah Sebelumnya",
+    "label": "Apakah Anda pernah merokok sebelumnya?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Merokok - Kapan Berhenti",
+    "label": "Kapan Anda berhenti merokok?",
+    "type": "select",
+    "options": [
+     "1 s.d <10 tahun lalu",
+     "10 s.d <15 tahun lalu",
+     "15 tahun lalu atau lebih"
+    ]
+   },
+   {
+    "key": "Merokok - Paparan Asap",
+    "label": "Terpapar/menghirup asap rokok orang lain dalam sebulan terakhir?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m_paru",
+  "kind": "Mandiri",
+  "title": "Penapisan Risiko Kanker Paru",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Paru - Merokok Setahun",
+    "label": "Merokok dalam setahun terakhir? (kosong = ikut Status Merokok)",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Paru - Merokok 15 Tahun",
+    "label": "Pernah merokok dalam 15 tahun terakhir?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Paru - Paparan Asap",
+    "label": "Terpapar asap rokok orang lain (rumah/lingkungan/tempat kerja) 1 bulan terakhir?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Paru - Keluarga Kanker Paru",
+    "label": "Riwayat kanker paru pada keluarga (ayah/ibu/saudara kandung)?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Paru - Gejala",
+    "label": "Gejala batuk lama/batuk berdarah/sesak/nyeri dada/leher bengkak/benjolan leher yang diobati tidak sembuh?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Paru - Riwayat TBC PPOK",
+    "label": "Pernah memiliki riwayat penyakit TBC atau PPOK?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m_tb",
+  "kind": "Mandiri",
+  "title": "Faktor Risiko TB - Mandiri",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "TB Mandiri - Batuk",
+    "label": "Pernah atau sedang batuk yang tidak sembuh-sembuh?",
+    "type": "select",
+    "options": [
+     "Ya, lebih dari 2 minggu",
+     "Ya, kurang dari 2 minggu",
+     "Tidak batuk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m_usus",
+  "kind": "Mandiri",
+  "title": "Faktor Risiko Kanker Usus",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Usus - Keluarga",
+    "label": "Anggota keluarga pernah menderita kanker kolorektal/usus?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Usus - Merokok",
+    "label": "Apakah Anda merokok? (kosong = ikut Status Merokok)",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Auto - Usia APCS Usus",
+    "label": "Usia - skor APCS",
+    "type": "select",
+    "options": [
+     "<50 tahun",
+     "50 - 69 tahun",
+     ">= 70 tahun"
+    ]
+   },
+   {
+    "key": "Auto - Jenis Kelamin APCS",
+    "label": "Jenis Kelamin - skor APCS",
+    "type": "select",
+    "options": [
+     "Laki-Laki",
+     "Perempuan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m_leher",
+  "kind": "Mandiri",
+  "title": "Kanker Leher Rahim",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Leher Rahim - Hubungan Seksual",
+    "label": "Pernah melakukan hubungan intim/seksual? (kosong = dari Status Perkawinan)",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m_tetanus",
+  "kind": "Mandiri",
+  "title": "Riwayat Imunisasi Tetanus (Status T)",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Tetanus - Status T",
+    "label": "Riwayat imunisasi tetanus (kosong = Tidak tahu atau tidak ingat)",
+    "type": "select",
+    "options": [
+     "Pernah imunisasi tetanus minimal dua kali",
+     "Pernah imunisasi tetanus satu kali",
+     "Pernah imunisasi tetanus tetapi tidak ingat berapa kali",
+     "Tidak tahu atau tidak ingat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m_jiwa",
+  "kind": "Mandiri",
+  "title": "Kesehatan Jiwa Dewasa",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Jiwa - Kurang Semangat",
+    "label": "2 minggu terakhir: kurang/tidak bersemangat melakukan kegiatan sehari-hari",
+    "type": "select",
+    "options": [
+     "Tidak sama sekali",
+     "Kurang dari 1 minggu",
+     "Lebih dari 1 minggu",
+     "Hampir setiap hari"
+    ]
+   },
+   {
+    "key": "Jiwa - Murung",
+    "label": "2 minggu terakhir: merasa murung, tertekan, atau putus asa",
+    "type": "select",
+    "options": [
+     "Tidak sama sekali",
+     "Kurang dari 1 minggu",
+     "Lebih dari 1 minggu",
+     "Hampir setiap hari"
+    ]
+   },
+   {
+    "key": "Jiwa - Cemas",
+    "label": "2 minggu terakhir: merasa gugup, cemas, atau gelisah",
+    "type": "select",
+    "options": [
+     "Tidak sama sekali",
+     "Kurang dari 1 minggu",
+     "Lebih dari 1 minggu",
+     "Hampir setiap hari"
+    ]
+   },
+   {
+    "key": "Jiwa - Khawatir",
+    "label": "2 minggu terakhir: tidak mampu mengendalikan rasa khawatir",
+    "type": "select",
+    "options": [
+     "Tidak sama sekali",
+     "Kurang dari 1 minggu",
+     "Lebih dari 1 minggu",
+     "Hampir setiap hari"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m_hati",
+  "kind": "Mandiri",
+  "title": "Faktor Risiko Hati",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Hati - Tes Hepatitis B Positif",
+    "label": "Pernah tes Hepatitis B dan hasil positif?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Hati - Keluarga Hepatitis B",
+    "label": "Ibu kandung/saudara sekandung menderita Hepatitis B?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Hati - Seks Berisiko",
+    "label": "Pernah berhubungan seksual berisiko/tanpa pengaman dengan bukan pasangan?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Hati - Transfusi Darah",
+    "label": "Pernah menerima transfusi darah?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Hati - Cuci Darah",
+    "label": "Pernah cuci darah/hemodialisis?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Hati - Narkoba Suntik",
+    "label": "Pernah menggunakan narkoba/obat terlarang dengan cara disuntik?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Hati - ODHIV",
+    "label": "Apakah Anda orang dengan HIV (ODHIV)?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Hati - Obat Hepatitis C",
+    "label": "Pernah pengobatan Hepatitis C dan tidak sembuh?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Hati - Kolesterol Tinggi",
+    "label": "Pernah didiagnosa/hasil pemeriksaan kolesterol tinggi?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_gizi",
+  "kind": "Nakes",
+  "title": "Gizi (BB - TB - Lingkar Perut)",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Berat Badan",
+    "label": "Berat Badan (titik untuk desimal)",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - Tinggi Badan",
+    "label": "Tinggi Badan",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - Lingkar Perut",
+    "label": "Lingkar Perut",
+    "type": "number",
+    "options": null
+   }
+  ]
+ },
+ {
+  "id": "n_td",
+  "kind": "Nakes",
+  "title": "Tekanan Darah Dewasa Lansia",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - TD Pernah Hipertensi",
+    "label": "Pernah dinyatakan tekanan darah tinggi? (kosong = tidak diisi)",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - TD Lama Hipertensi (Bulan)",
+    "label": "Sudah berapa bulan didiagnosis hipertensi (total bulan, 1 tahun = 12)",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - Sistolik",
+    "label": "Tekanan Darah Sistolik",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - Diastolik",
+    "label": "Tekanan Darah Diastolik",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - Sistolik 2",
+    "label": "Tekanan Darah Sistolik ke-2 (opsional)",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - Diastolik 2",
+    "label": "Tekanan Darah Diastolik ke-2 (opsional)",
+    "type": "number",
+    "options": null
+   }
+  ]
+ },
+ {
+  "id": "n_gula",
+  "kind": "Nakes",
+  "title": "Gula Darah Dewasa Lansia",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - GD Pernah Diabetes",
+    "label": "Pernah dinyatakan diabetes/kencing manis oleh dokter?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - GD Lama Diabetes (Bulan)",
+    "label": "Sudah berapa bulan didiagnosis diabetes (total bulan, 1 tahun = 12)",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - GDS",
+    "label": "Gula Darah Sewaktu (GDS)",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - GDS 2",
+    "label": "GDS ke-2 (hanya bila belum pernah didiagnosis diabetes)",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - GDP",
+    "label": "Gula Darah Puasa (GDP)",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - GD 2 Jam PP",
+    "label": "Gula Darah 2 Jam PP",
+    "type": "number",
+    "options": null
+   }
+  ]
+ },
+ {
+  "id": "n_tbx",
+  "kind": "Nakes",
+  "title": "Faktor Risiko dan Skrining X-Ray TB (Dewasa & Lansia)",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - TB Batuk",
+    "label": "Batuk yang tidak sembuh-sembuh",
+    "type": "select",
+    "options": [
+     "Ya, lebih dari 2 minggu",
+     "Ya, kurang dari 2 minggu",
+     "Tidak batuk"
+    ]
+   },
+   {
+    "key": "Nakes - TB BB Turun",
+    "label": "BB turun tanpa sebab jelas / BB tidak naik / nafsu makan turun",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - TB Demam",
+    "label": "Demam hilang timbul tanpa sebab jelas",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - TB Keringat Malam",
+    "label": "Berkeringat di malam hari tanpa kegiatan",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - TB KGB",
+    "label": "Pembesaran kelenjar getah bening",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - TB Radiografi",
+    "label": "Dilakukan pemeriksaan radiografi toraks",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - TB Hasil Rontgen",
+    "label": "Hasil rontgen (foto toraks)",
+    "type": "select",
+    "options": [
+     "Normal",
+     "Abnormal TBC",
+     "Abnormal non TBC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_tb",
+  "kind": "Nakes",
+  "title": "Pemeriksaan Tuberkulosis (Dewasa & Lansia)",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - TB Kontak",
+    "label": "Kontak dengan pasien TBC",
+    "type": "select",
+    "options": [
+     "Riwayat kontak serumah",
+     "Riwayat kontak erat",
+     "Tidak ada",
+     "Tidak diketahui"
+    ]
+   },
+   {
+    "key": "Nakes - TB Jenis TBC Kontak",
+    "label": "Jenis TBC pasien yang berkontak dengan Anda",
+    "type": "select",
+    "options": [
+     "Bakteriologis",
+     "Klinis"
+    ]
+   },
+   {
+    "key": "Nakes - TB Metode",
+    "label": "Metode pemeriksaan (untuk terduga TB)",
+    "type": "select",
+    "options": [
+     "TCM",
+     "BTA",
+     "NPOC",
+     "Tidak dilakukan"
+    ]
+   },
+   {
+    "key": "Nakes - TB Hasil TCM",
+    "label": "Hasil Pemeriksaan TCM",
+    "type": "select",
+    "options": [
+     "Mtb not detected (Neg)",
+     "Mtb detected, Rif resistance not detected (Rif Sen)",
+     "Mtb detected, Rif resistance detected (Rif Res)",
+     "MTB detected, Rif Resistance Indeterminate (Rif Indet)",
+     "Invalid",
+     "Error",
+     "No Result"
+    ]
+   },
+   {
+    "key": "Nakes - TB Hasil BTA",
+    "label": "Hasil Pemeriksaan BTA",
+    "type": "select",
+    "options": [
+     "Positif",
+     "Negatif"
+    ]
+   },
+   {
+    "key": "Nakes - TB Hasil NPOC",
+    "label": "Hasil Pemeriksaan NPOC",
+    "type": "select",
+    "options": [
+     "Positif",
+     "Negatif"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_kusta",
+  "kind": "Nakes",
+  "title": "Pemeriksaan Penyakit Kusta",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Kusta",
+    "label": "Bercak kulit putih/merah yang kurang rasa, tidak gatal, tidak nyeri?",
+    "type": "select",
+    "options": [
+     "Kusta",
+     "Bukan kusta",
+     "Meragukan",
+     "Tidak Ada"
+    ]
+   },
+   {
+    "key": "Nakes - Kusta BTA Observasi",
+    "label": "Hasil pemeriksaan BTA atau observasi 3-6 bulan (opsional)",
+    "type": "select",
+    "options": [
+     "Kusta",
+     "Bukan kusta",
+     "Meragukan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_frambusia",
+  "kind": "Nakes",
+  "title": "Pemeriksaan Penyakit Frambusia",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Frambusia",
+    "label": "Ada papul/nodul/ulkus/krusta papiloma?",
+    "type": "select",
+    "options": [
+     "Suspek frambusia",
+     "Bukan frambusia",
+     "Tidak Ada"
+    ]
+   },
+   {
+    "key": "Nakes - Frambusia RDT",
+    "label": "Hasil pemeriksaan RDT Treponema Frambusia",
+    "type": "select",
+    "options": [
+     "Reaktif",
+     "Non Reaktif"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_skabies",
+  "kind": "Nakes",
+  "title": "Pemeriksaan Penyakit Skabies",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Skabies",
+    "label": "Koreng/ruam/bentol/kudis bergerombol yang gatal terutama malam hari?",
+    "type": "select",
+    "options": [
+     "Skabies",
+     "Meragukan",
+     "Bukan Skabies",
+     "Tidak Ada"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_telinga_mata",
+  "kind": "Nakes",
+  "title": "Skrining Telinga dan Mata (18-39 / >=40 tahun)",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Serumen Impaksi",
+    "label": "Telinga luar (serumen impaksi)",
+    "type": "select",
+    "options": [
+     "Tidak ada serumen impaksi",
+     "Ada serumen impaksi"
+    ]
+   },
+   {
+    "key": "Nakes - Infeksi Telinga",
+    "label": "Telinga luar (infeksi telinga)",
+    "type": "select",
+    "options": [
+     "Tidak ada infeksi telinga",
+     "Ada infeksi telinga"
+    ]
+   },
+   {
+    "key": "Nakes - Tajam Pendengaran",
+    "label": "Hasil pemeriksaan tajam pendengaran",
+    "type": "select",
+    "options": [
+     "Normal",
+     "Curiga gangguan pendengaran"
+    ]
+   },
+   {
+    "key": "Nakes - Tes Penala",
+    "label": "Hasil tes penala (opsional)",
+    "type": "select",
+    "options": [
+     "Normal",
+     "Gangguan Pendengaran dan/atau kelainan lainnya"
+    ]
+   },
+   {
+    "key": "Nakes - Tajam Penglihatan",
+    "label": "Hasil skrining tajam penglihatan",
+    "type": "select",
+    "options": [
+     "Normal (visus 6/6 - 6/12)",
+     "Curiga gangguan penglihatan (visus <6/12)"
+    ]
+   },
+   {
+    "key": "Nakes - Snellen",
+    "label": "Hasil pemeriksaan visus (snellen chart)",
+    "type": "select",
+    "options": [
+     "Normal (visus 6/6 - 6/12)",
+     "Gangguan penglihatan ringan (visus <6/12 - 6/18)",
+     "Gangguan penglihatan sedang (<6/18 - 6/60)",
+     "Gangguan penglihatan berat (<6/60 - 3/60)",
+     "Buta (<3/60)"
+    ]
+   },
+   {
+    "key": "Nakes - Pinhole",
+    "label": "Pemeriksaan Pinhole (opsional)",
+    "type": "select",
+    "options": [
+     "Visus membaik",
+     "Visus tidak membaik (visus tetap)"
+    ]
+   },
+   {
+    "key": "Nakes - Pupil",
+    "label": "Hasil pemeriksaan pupil (opsional)",
+    "type": "select",
+    "options": [
+     "Curiga Katarak",
+     "Normal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_gigi1",
+  "kind": "Nakes",
+  "title": "Skrining Gigi: Karies dan Gigi Hilang",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Gigi Karies",
+    "label": "Gigi karies",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - Gigi Hilang",
+    "label": "Gigi hilang/dicabut",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_gigi2",
+  "kind": "Nakes",
+  "title": "Skrining Gigi: Penyakit Periodontal",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Gigi Periodontal",
+    "label": "Penyakit periodontal",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - Gigi Goyang",
+    "label": "Gigi goyang",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_ppok",
+  "kind": "Nakes",
+  "title": "Pemeriksaan PPOK (Skrining PUMA)",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - PPOK Merokok",
+    "label": "Sedang/mempunyai riwayat merokok? (kosong = ikut Status Merokok)",
+    "type": "select",
+    "options": [
+     "Iya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - PPOK Bungkus Per Tahun",
+    "label": "Jika perokok aktif, berapa bungkus per tahun? (opsional)",
+    "type": "select",
+    "options": [
+     "<20 bungkus per tahun",
+     "20-30 bungkus per tahun",
+     ">30 bungkus per tahun"
+    ]
+   },
+   {
+    "key": "Nakes - PPOK Napas Pendek",
+    "label": "Napas pendek saat berjalan lebih cepat / jalan menanjak?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - PPOK Dahak",
+    "label": "Biasanya berdahak saat tidak selesma/flu?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - PPOK Batuk",
+    "label": "Biasanya batuk saat tidak selesma/flu?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - PPOK Spirometri",
+    "label": "Pernah diminta pemeriksaan spirometri/peak flow meter?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Auto - Usia PUMA",
+    "label": "Usia - skor PUMA",
+    "type": "select",
+    "options": [
+     "40-49",
+     "50-59",
+     "=>60"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_co",
+  "kind": "Nakes",
+  "title": "Pemeriksaan Kadar CO",
+  "kirim_kosong": true,
+  "fields": [
+   {
+    "key": "Nakes - Kadar CO",
+    "label": "Kadar CO pernapasan (wajib bila merokok/terpapar asap rokok; kosong = otomatis 7-10 ppm perokok, 3-6 ppm terpapar)",
+    "type": "number",
+    "options": null
+   }
+  ]
+ },
+ {
+  "id": "n_hepatitis",
+  "kind": "Nakes",
+  "title": "Pemeriksaan Hepatitis",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Hepatitis B",
+    "label": "Hasil Rapid Test Hepatitis B",
+    "type": "select",
+    "options": [
+     "HBsAg Non Reaktif",
+     "HBsAg Reaktif"
+    ]
+   },
+   {
+    "key": "Nakes - Hepatitis C",
+    "label": "Hasil Rapid Test Hepatitis C",
+    "type": "select",
+    "options": [
+     "Anti HCV Non Reaktif",
+     "Anti HCV Reaktif"
+    ]
+   },
+   {
+    "key": "Nakes - Hepatitis VL HCV RNA",
+    "label": "Hasil VL HCV RNA (hanya bila Anti HCV Reaktif; opsional)",
+    "type": "select",
+    "options": [
+     "VL HCV RNA Negatif",
+     "VL HCV RNA Positif"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_fibrosis",
+  "kind": "Nakes",
+  "title": "Pemeriksaan Fibrosis/Sirosis Hati",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - SGOT",
+    "label": "Nilai SGOT",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - Trombosit",
+    "label": "Pemeriksaan Trombosit",
+    "type": "number",
+    "options": null
+   }
+  ]
+ },
+ {
+  "id": "n_ginjal_p",
+  "kind": "Nakes",
+  "title": "Skrining Fungsi Ginjal (Perempuan / Laki-laki, usia >=40 dengan risiko HT/DM)",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Kreatinin",
+    "label": "Hasil Pemeriksaan Kreatinin",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - Ureum",
+    "label": "Hasil Pemeriksaan Ureum",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - e-LFG",
+    "label": "Nilai Hasil pemeriksaan e-LFG (CKD-EPI)",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Auto - Usia Tahun",
+    "label": "Usia",
+    "type": "number"
+   }
+  ]
+ },
+ {
+  "id": "n_ginjal_k",
+  "kind": "Nakes",
+  "title": "Skrining Kerusakan Ginjal",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Albumin Urin",
+    "label": "Konsentrasi Albumin Urin",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - Kreatinin Urin",
+    "label": "Konsentrasi Kreatinin Urin",
+    "type": "number",
+    "options": null
+   }
+  ]
+ },
+ {
+  "id": "n_lipid",
+  "kind": "Nakes",
+  "title": "POCT Lipid Panel",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Kolesterol Total",
+    "label": "Kolesterol Total",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - HDL",
+    "label": "HDL",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - LDL",
+    "label": "LDL",
+    "type": "number",
+    "options": null
+   },
+   {
+    "key": "Nakes - Trigliserida",
+    "label": "Trigliserida",
+    "type": "number",
+    "options": null
+   }
+  ]
+ },
+ {
+  "id": "n_jantung",
+  "kind": "Nakes",
+  "title": "Skrining Jantung (EKG)",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - EKG Hasil",
+    "label": "Hasil Pemeriksaan EKG",
+    "type": "select",
+    "options": [
+     "Normal",
+     "Abnormal"
+    ]
+   },
+   {
+    "key": "Nakes - EKG Jenis",
+    "label": "Pemeriksaan EKG (jenis)",
+    "type": "select",
+    "options": [
+     "Normal",
+     "Abnormal ST Depresi",
+     "Abnormal T Inversi",
+     "Abnormal Hipertrofi Ventrikel Kiri",
+     "Abnormal Atrial Fibrilasi",
+     "Abnormal Q-Patologis",
+     "Abnormal ST Elevasi",
+     "Abnormal Gambaran Abnormal Lainnya"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_payudara",
+  "kind": "Nakes",
+  "title": "Skrining Kanker Payudara",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Payudara Pemeriksaan",
+    "label": "Pemeriksaan yang dilakukan",
+    "type": "select",
+    "options": [
+     "SADANIS",
+     "USG Payudara"
+    ]
+   },
+   {
+    "key": "Nakes - Payudara Hasil SADANIS",
+    "label": "Hasil pemeriksaan SADANIS",
+    "type": "select",
+    "options": [
+     "Normal",
+     "Ditemukan benjolan",
+     "Curiga kanker"
+    ]
+   },
+   {
+    "key": "Nakes - Payudara Hasil USG",
+    "label": "Hasil pemeriksaan USG Payudara",
+    "type": "select",
+    "options": [
+     "Normal",
+     "Simple cyst",
+     "Non simple cyst"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_iva",
+  "kind": "Nakes",
+  "title": "Pemeriksaan Inspekulo dan IVA",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Inspekulo",
+    "label": "Pemeriksaan Inspekulo",
+    "type": "select",
+    "options": [
+     "Normal",
+     "Curiga kanker"
+    ]
+   },
+   {
+    "key": "Nakes - IVA",
+    "label": "Pemeriksaan Inspeksi Visual Asam Asetat (IVA)",
+    "type": "select",
+    "options": [
+     "Negatif",
+     "Positif"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_hpv",
+  "kind": "Nakes",
+  "title": "Hasil Pemeriksaan HPV-DNA",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - HPV Hasil",
+    "label": "Hasil pemeriksaan DNA HPV",
+    "type": "select",
+    "options": [
+     "HPV Negatif",
+     "HPV Positif"
+    ]
+   },
+   {
+    "key": "Nakes - HPV Tipe 16",
+    "label": "Positif HPV tipe 16?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - HPV Tipe 18",
+    "label": "Positif HPV tipe 18?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - HPV Tipe 52",
+    "label": "Positif HPV tipe 52? (opsional)",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   },
+   {
+    "key": "Nakes - HPV Onkogenik Lain",
+    "label": "Positif HPV tipe onkogenik lain (selain 16, 18, 52)?",
+    "type": "select",
+    "options": [
+     "Ya",
+     "Tidak"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_catin",
+  "kind": "Nakes",
+  "title": "Pemeriksaan Calon Pengantin Perempuan",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Catin Hemoglobin",
+    "label": "Kadar Hemoglobin (isi hanya bila peserta calon pengantin)",
+    "type": "number",
+    "options": null
+   }
+  ]
+ },
+ {
+  "id": "n_hiv",
+  "kind": "Nakes",
+  "title": "Pemeriksaan HIV",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - HIV R1",
+    "label": "Hasil Rapid Test HIV R1 (kosong = tidak diperiksa)",
+    "type": "select",
+    "options": [
+     "Non Reaktif",
+     "Reaktif"
+    ]
+   },
+   {
+    "key": "Nakes - HIV R2",
+    "label": "Hasil Rapid Test HIV R2 (bila R1 Reaktif)",
+    "type": "select",
+    "options": [
+     "Non Reaktif",
+     "Reaktif"
+    ]
+   },
+   {
+    "key": "Nakes - HIV R1 Ulang",
+    "label": "Hasil R1 ulang (bila R2 Non Reaktif)",
+    "type": "select",
+    "options": [
+     "Non Reaktif",
+     "Reaktif"
+    ]
+   },
+   {
+    "key": "Nakes - HIV R3",
+    "label": "Hasil R3 (bila R2 Reaktif)",
+    "type": "select",
+    "options": [
+     "Non Reaktif",
+     "Reaktif"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_sifilis",
+  "kind": "Nakes",
+  "title": "Pemeriksaan Sifilis",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Sifilis",
+    "label": "Hasil Pemeriksaan Rapid Test Sifilis (kosong = tidak diperiksa)",
+    "type": "select",
+    "options": [
+     "Non Reaktif",
+     "Reaktif"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_paru",
+  "kind": "Nakes",
+  "title": "Skrining Kanker Paru (Usia =>45 thn, skor APCS)",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Paru Diagnosis Kanker",
+    "label": "Pernah didiagnosis/menderita kanker?",
+    "type": "select",
+    "options": [
+     "Memiliki diagnosis kanker >5 tahun yang lalu",
+     "Memiliki diagnosis kanker <5 tahun yang lalu",
+     "Tidak pernah didiagnosis menderita kanker"
+    ]
+   },
+   {
+    "key": "Nakes - Paru Keluarga Kanker",
+    "label": "Keluarga (ayah/ibu/saudara kandung) didiagnosis kanker?",
+    "type": "select",
+    "options": [
+     "Memiliki keluarga yang terdiagnosis kanker paru",
+     "Memiliki keluarga yang terdiagnosis kanker lain",
+     "Tidak ada keluarga yang terdiagnosis kanker"
+    ]
+   },
+   {
+    "key": "Nakes - Paru Riwayat Merokok",
+    "label": "Riwayat merokok/paparan asap rokok",
+    "type": "select",
+    "options": [
+     "Perokok aktif (dalam 1 tahun ini masih merokok)",
+     "Perokok/bekas perokok berhenti <10 tahun lalu",
+     "Perokok pasif dari lingkungan rumah/tempat kerja",
+     "Tidak pernah merokok"
+    ]
+   },
+   {
+    "key": "Nakes - Paru Tempat Kerja",
+    "label": "Tempat kerja mengandung zat karsinogenik?",
+    "type": "select",
+    "options": [
+     "Ya, memiliki tempat kerja mengandung zat karsinogenik",
+     "Tidak yakin tempat kerja mengandung zat karsinogenik",
+     "Tidak tempat kerja mengandung zat karsinogenik"
+    ]
+   },
+   {
+    "key": "Nakes - Paru Tempat Tinggal",
+    "label": "Lingkungan tempat tinggal berpotensi tinggi?",
+    "type": "select",
+    "options": [
+     "Memiliki tempat tinggal berpotensi tinggi",
+     "Tidak yakin memiliki tempat tinggal berpotensi tinggi",
+     "Tidak memiliki tempat tinggal berpotensi tinggi"
+    ]
+   },
+   {
+    "key": "Nakes - Paru Lingkungan Rumah",
+    "label": "Lingkungan dalam rumah tidak sehat?",
+    "type": "select",
+    "options": [
+     "Memiliki lingkungan dalam rumah yang tidak sehat",
+     "Tidak yakin memiliki lingkungan dalam rumah yang tidak sehat",
+     "Memiliki lingkungan dalam rumah yang sehat"
+    ]
+   },
+   {
+    "key": "Nakes - Paru Penyakit Paru Kronik",
+    "label": "Pernah didiagnosis penyakit paru kronik?",
+    "type": "select",
+    "options": [
+     "Pernah didiagnosis tuberkulosis (TBC)",
+     "Pernah didiagnosis penyakit kronis lain (PPOK, ILD, dll)",
+     "Tidak pernah didiagnosis penyakit paru kronik"
+    ]
+   },
+   {
+    "key": "Auto - Usia APCS Paru",
+    "label": "Usia - skor APCS",
+    "type": "select",
+    "options": [
+     "<45 thn",
+     "45-65 thn",
+     ">65 tahun"
+    ]
+   },
+   {
+    "key": "Auto - Jenis Kelamin APCS",
+    "label": "Jenis Kelamin - skor APCS",
+    "type": "select",
+    "options": [
+     "Laki-Laki",
+     "Perempuan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n_usus",
+  "kind": "Nakes",
+  "title": "Pemeriksaan Lanjutan Kanker Usus (TL APCS)",
+  "kirim_kosong": false,
+  "fields": [
+   {
+    "key": "Nakes - Usus Kesediaan",
+    "label": "Kesediaan diperiksa Colok Dubur",
+    "type": "select",
+    "options": [
+     "Bersedia",
+     "Menolak",
+     "Tidak tahu"
+    ]
+   },
+   {
+    "key": "Nakes - Usus Colok Dubur",
+    "label": "Colok Dubur (hanya bila bersedia)",
+    "type": "select",
+    "options": [
+     "Ditemukan benjolan",
+     "Tidak ditemukan benjolan"
+    ]
+   },
+   {
+    "key": "Nakes - Usus Darah Samar",
+    "label": "Hasil pemeriksaan Darah Samar (hanya bila bersedia)",
+    "type": "select",
+    "options": [
+     "Negatif",
+     "Positif"
+    ]
+   }
+  ]
+ }
+]

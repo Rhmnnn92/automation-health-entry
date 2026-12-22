@@ -1,0 +1,109 @@
+URL: https://sehatindonesiaku.kemkes.go.id/ckg-pelayanan/detail-pemeriksaan?_d=eyJlIjoiNmxyS3NoaWJEU3d3clcwNW1GZHJueHkvZ0prV2NqZ1NHdkZsWWxPeE5EdzRaZVlTN2pqVEZ1MkpqNk1FT1NrNVpFSTBKbnJsb3cxSXFoNVlEd3N1blZORnNHaW1JMThIdWs4S3ZwWE0zZVdwUjN3PSIsIml2Ijoib3YxdFRKUlU4Q1pxc0plcyIsImVrIjoicTNBRjZNeE53UG94ZjIvUHhadmxZQTdwNnl0ZDRtczdQYjUwR1o5ZjAxWmhiTUZEY1ZQSHU2VlJIcjY2ZFVaaUszZTJTNjI1NG5ja0lTZnR1U3FDWHh0dXdLUjRPMHZ0amduWHR6T2lid2xHakY4S1hjVzVZN1hhS1dheHJYa0xQcjRvSUwza3FLVDZyeGFuQ0ZZNVRJZFFQRS8rQ0czK2krTnFlU01qRVNEYWZuamxsUmI2UEwwWjZwUUtCODZtKzl2bG9lUnM3T0IxaUd6UTl3S2VXSXpMZ0FQUnFkRlNPeWVCTnNnUWlIM08xeVU3NHc1RFpoZUFwN0NiRGVNNXZpZHZWYWRBYm45YXpOQWxCRTRGUjgyamo0MFBZMzUvRjV1Wi80WDA1RkpjbVBROEZKSnp0ZWkyY1BCZGRIVm5lUFh2SHFOWFVGOG8vb0pHSnJsL1F3PT0iLCJrIjoiSDRMWU5Ia0VVbCJ9
+
+CKG Umum
+CKG Sekolah
+Tatalaksana
+Klaster 2
+Klaster 3
+Klaster 4
+Ganti Password
+Ketentuan umum dan Kebijakan privasi
+Pusat Bantuan
+Keluar
+Feby Renaldi Adiwijaya
+Puskesmas Pagerageung
+Cek Kesehatan Gratis
+Belum Pemeriksaan
+Mulai Pemeriksaan
+Mulai Tatalaksana
+
+Anda sedang melakukan pelayanan sebagai Puskesmas di Puskesmas Pagerageung. 
+
+HILYA ALMAHAYRA
+Detail Data
+NIK
+3206384710240003
+Tanggal Lahir
+30 Oktober 2024
+Umur Saat Pemeriksaan
+1 Tahun, 10 Bulan, 25 Hari
+Jenis Kelamin
+Perempuan
+Nama Ibu/Wali
+ELIS MULYANI
+Nomor Tiket
+AC4-HYM
+Pemeriksaan Mandiri
+Version 1.1.0
+Jumlah Pemeriksaan (0/2)
+Layanan
+	
+Status
+	
+Aksi
+
+Demografi Anak		
+Input Data
+
+Status Imunisasi Rutin Balita		
+Input Data
+Pelayanan oleh Nakes
+Version 1.1.0
+Kirim Rapor (0/1)
+Lihat Rapor
+Panduan Pemeriksaan
+(0/14)
+Layanan
+Status
+Aksi
+Skrining Telinga dan Mata (1-2 tahun)
+Skrining Telinga dan Mata (1-2 tahun)
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Gula Darah Anak
+Pemeriksaan Gula Darah Anak
+Belum Pemeriksaan
+Input Data
+Layanan Penyakit Tropis Terabaikan
+Pemeriksaan Penyakit Kusta
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Penyakit Frambusia (untuk daerah endemis atau berisiko frambusia)
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Penyakit Skabies
+Belum Pemeriksaan
+Input Data
+Skrining Pertumbuhan - Balita dan Anak Prasekolah 1- 5 Tahun
+Skrining Pertumbuhan - Balita dan Anak Prasekolah 1-5 Tahun
+Belum Pemeriksaan
+Input Data
+Skrining Perkembangan Balita 18 Bulan -2 Tahun
+Kuesioner Pra Skrining Perkembangan (KPSP)
+Belum Pemeriksaan
+Input Data
+M-CHAT - 1. Penapisan
+Belum Pemeriksaan
+Input Data
+M-CHAT 2. Lanjutan jika terindikasi terlambat bicara, ada gangguan komunikasi atau interaksi sosial dan perilaku yang berulang-ulang
+Belum Pemeriksaan
+Input Data
+Skrining Gigi - Anak
+Pemeriksaan Gigi - Anak
+Belum Pemeriksaan
+Input Data
+Tuberkulosis - Skrining Nakes Anak 1-9 tahun
+Faktor Risiko dan Skrining X-Ray TB (Anak 1-9 tahun)
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Tuberkulosis (Anak)
+Belum Pemeriksaan
+Input Data
+Skrining Talasemia (Rapid Test Hemoglobin)
+Rapid Test Hemoglobin - Balita
+Belum Pemeriksaan
+Input Data
+Skrining Lanjutan Talasemia - Balita dan Anak Prasekolah
+Skrining Lanjutan Talasemia - Balita dan Anak Prasekolah
+Belum Pemeriksaan
+Input Data

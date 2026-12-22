@@ -1,0 +1,5 @@
+URL: https://sehatindonesiaku.kemkes.go.id/auth/login?q=error
+
+Terjadi Kesalahan
+Silahkan lakukan login ulang
+Copyright © 2022 Digital Transformation Office, Kementerian Kesehatan Republik Indonesia

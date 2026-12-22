@@ -1,0 +1,82 @@
+URL: https://sehatindonesiaku.kemkes.go.id/ckg-pelayanan/detail-pemeriksaan?_d=eyJlIjoibm1JNmFPcGdaU2pKNlhwd2F0dkhSQlVaRGIyVkpiOGpSUFJlVi81dERaWWo3KzR0QmJ4OGFGbzM3bzI4QnhEaDhQWTJBSWo0MXJZRk0waXZDQXRSTnduOXNGbnRSK21MVzN4amRmNEFXQ0ZFdEJrPSIsIml2IjoiUVFkQnB2Tm5VMWtieXhQbiIsImVrIjoibEY0MXlMbmFlQXVzNFNGT1ZZOEhtNkcyZDBjbUhTaVZibk5mdVdLcFV2Tzk4eHFoU212ampkN0YzRWg1Z3crWWErc0U1Q0MwdFdXalVWVXRUVk90ZzNKT29wTVduVU4wVVFPRzFDWGF4dGRmNkxhckxabTdsRFd4Q2ZaaysrREJZU09qd3BQRVczbE9rN09KS1ZOK3o1NUhodkpvYmV6c21PWmNObmhjaGk1N0lZbVpaQ1h5SFVOakpvMk5QNW1DMHBqZjlSRHhNdGcrdVZKaXYra0E5YWtJSW1ORldoeVg1RThmOUVKSjFBNWYxNURVc2plSWNSNktROWhxY010WFExeXdmN1gwYjVrSU8xY2xwbHZweHFPbTZTK1JlNnlrcXBoc2RUMXJFakJSZHBGZWFPLzhWT09qenpaK0hSL1BDbTAxOFY2UXlXMHZIS29rWXNBZkpnPT0iLCJrIjoiLWgyU21pUllLNSJ9
+
+Cek Kesehatan Gratis
+Belum Pemeriksaan
+Mulai Pemeriksaan
+Mulai Tatalaksana
+
+Anda sedang melakukan pelayanan sebagai Puskesmas di Puskesmas Pagerageung. 
+
+GHINA MAISHA
+Detail Data
+NIK
+3206384705250001
+Tanggal Lahir
+7 Mei 2025
+Umur Saat Pemeriksaan
+1 Tahun, 4 Bulan, 16 Hari
+Jenis Kelamin
+Perempuan
+Nama Ibu/Wali
+ELIN MARLINA NURHASANAH
+Nomor Tiket
+NAE-UD5
+Pemeriksaan Mandiri
+Version 1.1.0
+Jumlah Pemeriksaan (0/1)
+Layanan
+	
+Status
+	
+Aksi
+
+Demografi Anak		
+Input Data
+Pelayanan oleh Nakes
+Version 1.1.0
+Kirim Rapor (0/1)
+Lihat Rapor
+Panduan Pemeriksaan
+(0/11)
+Layanan
+Status
+Aksi
+Layanan Penyakit Tropis Terabaikan
+Pemeriksaan Penyakit Kusta
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Penyakit Frambusia (untuk daerah endemis atau berisiko frambusia)
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Penyakit Skabies
+Belum Pemeriksaan
+Input Data
+Skrining Telinga dan Mata (1-2 tahun)
+Skrining Telinga dan Mata (1-2 tahun)
+Belum Pemeriksaan
+Input Data
+Skrining Pertumbuhan - Balita dan Anak Prasekolah 1- 5 Tahun
+Skrining Pertumbuhan - Balita dan Anak Prasekolah 1-5 Tahun
+Belum Pemeriksaan
+Input Data
+Skrining Perkembangan Balita 18 Bulan -2 Tahun
+Kuesioner Pra Skrining Perkembangan (KPSP)
+Belum Pemeriksaan
+Input Data
+M-CHAT - 1. Penapisan
+Belum Pemeriksaan
+Input Data
+M-CHAT 2. Lanjutan jika terindikasi terlambat bicara, ada gangguan komunikasi atau interaksi sosial dan perilaku yang berulang-ulang
+Belum Pemeriksaan
+Input Data
+Tuberkulosis - Skrining Nakes Anak 1-9 tahun
+Faktor Risiko dan Skrining X-Ray TB (Anak 1-9 tahun)
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Tuberkulosis (Anak)
+Belum Pemeriksaan
+Input Data
+Skrining Gigi - Anak
+Pemeriksaan Gigi - Anak
+Belum Pemeriksaan
+Input Data

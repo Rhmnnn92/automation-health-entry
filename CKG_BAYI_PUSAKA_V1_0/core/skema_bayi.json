@@ -1,0 +1,219 @@
+[
+    {
+        "id": "b_hepb",
+        "kind": "Nakes",
+        "title": "Riwayat Imunisasi Hepatitis B",
+        "fields": [
+            {
+                "key": "Nakes - Hepatitis B",
+                "label": "Sudah mendapat imunisasi Hepatitis B saat bayi",
+                "type": "select",
+                "options": [
+                    "Sudah",
+                    "Belum"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "b_berat",
+        "kind": "Nakes",
+        "title": "Berat Lahir",
+        "fields": [
+            {
+                "key": "Nakes - Berat Lahir",
+                "label": "Berat Lahir",
+                "type": "number",
+                "int": true,
+                "min": 500,
+                "max": 6500,
+                "unit": "gram"
+            },
+            {
+                "key": "Nakes - Berat Badan Saat Ini",
+                "label": "Berat Badan Saat Ini (usia >24 jam)",
+                "type": "number",
+                "int": true,
+                "min": 500,
+                "max": 15000,
+                "unit": "gram"
+            }
+        ]
+    },
+    {
+        "id": "b_pjb",
+        "kind": "Nakes",
+        "title": "Pemeriksaan Jantung Bawaan",
+        "fields": [
+            {
+                "key": "Nakes - PJB Tangan Kanan",
+                "label": "Pemeriksaan PJB - Tangan kanan (Oksimeter)",
+                "type": "number",
+                "int": true,
+                "min": 50,
+                "max": 100,
+                "unit": "%"
+            },
+            {
+                "key": "Nakes - PJB Kaki",
+                "label": "Pemeriksaan PJB - Kaki",
+                "type": "number",
+                "int": true,
+                "min": 50,
+                "max": 100,
+                "unit": "%"
+            }
+        ]
+    },
+    {
+        "id": "b_tumit",
+        "kind": "Nakes",
+        "title": "Pengambilan Darah Tumit",
+        "fields": [
+            {
+                "key": "Nakes - Darah Tumit",
+                "label": "Dilakukan pengambilan darah tumit",
+                "type": "select",
+                "options": [
+                    "Ya",
+                    "Tidak"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "b_shk_hasil",
+        "kind": "Nakes",
+        "title": "Hasil Pemeriksaan SHK, G6PD, HAK",
+        "fields": [
+            {
+                "key": "Nakes - Hasil SHK",
+                "label": "Hasil SHK (Hipotiroid Kongenital)",
+                "type": "select",
+                "options": [
+                    "Positif",
+                    "Negatif"
+                ]
+            },
+            {
+                "key": "Nakes - Hasil G6PD",
+                "label": "Hasil G6PD",
+                "type": "select",
+                "options": [
+                    "Positif",
+                    "Negatif"
+                ]
+            },
+            {
+                "key": "Nakes - Hasil HAK",
+                "label": "Hasil HAK",
+                "type": "select",
+                "options": [
+                    "Positif",
+                    "Negatif"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "b_shk_konfirmasi",
+        "kind": "Nakes",
+        "title": "Tes Konfirmasi Pemeriksaan SHK, G6PD, HAK",
+        "fields": [
+            {
+                "key": "Nakes - Konfirmasi SHK",
+                "label": "Tes konfirmasi SHK (hanya untuk TSH >20)",
+                "type": "select",
+                "options": [
+                    "Ya",
+                    "Tidak"
+                ]
+            },
+            {
+                "key": "Nakes - Konfirmasi G6PD",
+                "label": "Tes konfirmasi G6PD",
+                "type": "select",
+                "options": [
+                    "Ya",
+                    "Tidak"
+                ]
+            },
+            {
+                "key": "Nakes - Konfirmasi HAK",
+                "label": "Tes konfirmasi HAK",
+                "type": "select",
+                "options": [
+                    "Ya",
+                    "Tidak"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "b_edukasi",
+        "kind": "Nakes",
+        "title": "Edukasi Warna Kulit dan Tinja Bayi (0-2 hari)",
+        "fields": [
+            {
+                "key": "Nakes - Edukasi Warna Kulit Tinja",
+                "label": "Dilakukan edukasi skrining bayi kuning dan warna tinja bayi",
+                "type": "select",
+                "options": [
+                    "Ya",
+                    "Tidak"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "b_kramer",
+        "kind": "Nakes",
+        "title": "Hasil Kramer pada Bayi Kuning (0-2 hari)",
+        "fields": [
+            {
+                "key": "Nakes - Hasil Kramer",
+                "label": "Hasil Kramer pada Bayi Kuning",
+                "type": "select",
+                "options": [
+                    "Normal",
+                    "Kramer 1-3",
+                    "Kramer >3"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "b_penilaian",
+        "kind": "Nakes",
+        "title": "Penilaian Warna Kulit dan Warna Tinja (14-28 hari)",
+        "fields": [
+            {
+                "key": "Nakes - Penilaian Tanggal",
+                "label": "Tanggal Pemeriksaan (format DDMMYYYY)",
+                "type": "text"
+            },
+            {
+                "key": "Nakes - Penilaian Kramer",
+                "label": "Hasil Kramer pada Bayi Kuning",
+                "type": "select",
+                "options": [
+                    "Normal",
+                    "Kramer 1",
+                    "Kramer 2",
+                    "Kramer 3",
+                    "Kramer 4",
+                    "Kramer 5"
+                ]
+            },
+            {
+                "key": "Nakes - Penilaian Warna Tinja",
+                "label": "Derajat penilaian warna tinja bayi",
+                "type": "select",
+                "options": [
+                    ">3 Normal",
+                    "<=3 Pucat"
+                ]
+            }
+        ]
+    }
+]

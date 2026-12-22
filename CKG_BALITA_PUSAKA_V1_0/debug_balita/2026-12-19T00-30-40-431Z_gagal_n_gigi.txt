@@ -1,0 +1,10 @@
+URL: https://sehatindonesiaku.kemkes.go.id/auth/login
+
+Selamat datang di Sehat IndonesiaKu
+Email
+Kata sandi
+Captcha
+Masuk
+Butuh bantuan ?
+Kirim aduan
+Copyright © 2022 Digital Transformation Office, Kementerian Kesehatan Republik Indonesia

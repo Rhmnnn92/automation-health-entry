@@ -1,0 +1,88 @@
+URL: https://sehatindonesiaku.kemkes.go.id/ckg-pelayanan/detail-pemeriksaan?_d=eyJlIjoiblA0UmhVSVp5elkvZVJvRTZaT0NpckFiYWRrV0N3ZHAyM3NiQXpRR3RtR0tQRCtJNnl1UWNkLzRNamRpSjdRWFR2SzY3YTlLZzYwU1dobGlNL0pOeDhROGE3aHllclVsUzAxb0J3bndWRjQ4RmJjPSIsIml2IjoidmlzRHc4Zm42VHVGWk5zMSIsImVrIjoiT0pneHZRcHpGRzVuaWRrNkwxMVpaREprVHprL2ZpU3pEVjhKb0ZoeDRvZkVlK2cvNkk5RHcyaHU5OWxwUWlQb3hXTDlhS2YxYXJ5UlgwUGVmKzJTaXI2SFVoT2Jub3FWTHZMdHRjRWVUWG1DcWhlcTl4Z29jUW56VU9Kck1ud0F1djluOTA2ZGlaaWMwWWs5SlpkcW9xdmV0WjUrd1FFWEhrSld3ZHcvREFmM0FRKzZycTdJSUNFaTd1TnJ4TmgrV3U1eEJCSnROc0FsN2xPbWNoc1BHazJLUTE5Q1loU2Rodm9hMldlWFhpdUJPb3NydWJxSDdMVTBXNFp0Z2hBZnBpZnFEUVhrLzhwc3FuNml3ZWhQTmlUN0kyU3ZkdGxiUVdkWU1iVGp5aWQ5aHlJY3dEdHhqbjhDdUFhYUZVcFBncVNEQkpYVmtvZU5rR2xEcE1HSTR3PT0iLCJrIjoibXJMcVg4eWxzRyJ9
+
+CKG Umum
+CKG Sekolah
+Tatalaksana
+Klaster 2
+Klaster 3
+Klaster 4
+Ganti Password
+Ketentuan umum dan Kebijakan privasi
+Pusat Bantuan
+Keluar
+Feby Renaldi Adiwijaya
+Puskesmas Pagerageung
+Cek Kesehatan Gratis
+Belum Pemeriksaan
+Mulai Pemeriksaan
+Mulai Tatalaksana
+
+Anda sedang melakukan pelayanan sebagai Puskesmas di Puskesmas Pagerageung. 
+
+ITANG
+Detail Data
+NIK
+3206700909251433
+Tanggal Lahir
+9 September 2025
+Umur Saat Pemeriksaan
+1 Tahun, 0 Bulan, 16 Hari
+Jenis Kelamin
+Laki-laki
+Nama Ibu/Wali
+LIA SRI DEWI MULYANI
+Nomor Tiket
+TLK-6L6
+Pemeriksaan Mandiri
+Version 1.1.0
+Jumlah Pemeriksaan (0/1)
+Layanan
+	
+Status
+	
+Aksi
+
+Demografi Anak		
+Input Data
+Pelayanan oleh Nakes
+Version 1.1.0
+Kirim Rapor (0/1)
+Lihat Rapor
+Panduan Pemeriksaan
+(0/9)
+Layanan
+Status
+Aksi
+Layanan Penyakit Tropis Terabaikan
+Pemeriksaan Penyakit Kusta
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Penyakit Frambusia (untuk daerah endemis atau berisiko frambusia)
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Penyakit Skabies
+Belum Pemeriksaan
+Input Data
+Skrining Telinga dan Mata (1-2 tahun)
+Skrining Telinga dan Mata (1-2 tahun)
+Belum Pemeriksaan
+Input Data
+Skrining Pertumbuhan - Balita dan Anak Prasekolah 1- 5 Tahun
+Skrining Pertumbuhan - Balita dan Anak Prasekolah 1-5 Tahun
+Belum Pemeriksaan
+Input Data
+Skrining Perkembangan Balita 12-17 Bln
+Kuesioner Pra Skrining Perkembangan (KPSP)
+Belum Pemeriksaan
+Input Data
+Skrining Gigi - Anak
+Pemeriksaan Gigi - Anak
+Belum Pemeriksaan
+Input Data
+Tuberkulosis - Skrining Nakes Anak 1-9 tahun
+Faktor Risiko dan Skrining X-Ray TB (Anak 1-9 tahun)
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Tuberkulosis (Anak)
+Belum Pemeriksaan
+Input Data

@@ -1,0 +1,691 @@
+[
+  {
+    "id": "m_demografi",
+    "kind": "Mandiri",
+    "title": "Demografi Anak",
+    "fields": [
+      {
+        "key": "Demografi - Disabilitas",
+        "label": "Status disabilitas anak",
+        "type": "select",
+        "options": [
+          "Non disabilitas",
+          "Penyandang disabilitas"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_imunisasi",
+    "kind": "Mandiri",
+    "title": "Riwayat Imunisasi Rutin Balita",
+    "fields": [
+      {
+        "key": "Imunisasi - Pernah 0-24 Bulan",
+        "label": "Pernah memperoleh imunisasi saat usia 0 sd 24 bulan",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "Imunisasi - Punya Catatan",
+        "label": "Memiliki/membawa catatan imunisasi (Buku KIA/dokumen lain) atau mengingat riwayat imunisasi",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "Imunisasi - Hepatitis B <24 Jam",
+        "label": "Hepatitis B (<24 jam)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - BCG",
+        "label": "BCG (<1 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - Polio Tetes 1",
+        "label": "Polio tetes 1 (1 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - DPT-HB-Hib 1",
+        "label": "DPT-HB-Hib 1 (2 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - Polio Tetes 2",
+        "label": "Polio tetes 2 (2 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - PCV 1",
+        "label": "PCV 1 (2 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - Rotavirus 1",
+        "label": "Rotavirus 1 (2 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - DPT-HB-Hib 2",
+        "label": "DPT-HB-Hib 2 (3 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - Polio Tetes 3",
+        "label": "Polio tetes 3 (3 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - PCV 2",
+        "label": "PCV 2 (3 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - Rotavirus 2",
+        "label": "Rotavirus 2 (3 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - Polio Tetes dan DPT-HB-Hib 3",
+        "label": "Polio tetes dan DPT-HB-Hib 3 (4 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - Polio Tetes 4",
+        "label": "Polio tetes 4 (4 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - Rotavirus 3",
+        "label": "Rotavirus 3 (4 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - IPV 1",
+        "label": "IPV 1 (4 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - Campak-Rubela 1",
+        "label": "Campak-Rubela 1 (9 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - DPT-HB-Hib 4",
+        "label": "Lanjutan DPT-HB-Hib 4 (18-24 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      },
+      {
+        "key": "Imunisasi - Campak-Rubela 2",
+        "label": "Lanjutan Campak-Rubela 2 (18-24 bulan)",
+        "type": "select",
+        "options": [
+          "Sudah",
+          "Belum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_gula",
+    "kind": "Mandiri",
+    "title": "Faktor Risiko Gula Darah Anak",
+    "fields": [
+      {
+        "key": "GD Mandiri - Pernah Diabetes",
+        "label": "Pernah dinyatakan diabetes/kencing manis oleh dokter",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "GD Mandiri - Lama Diabetes (Bulan)",
+        "label": "Sudah berapa bulan didiagnosis diabetes (total bulan, 1 tahun = 12)",
+        "type": "number",
+        "options": null
+      },
+      {
+        "key": "GD Mandiri - Sering Lapar",
+        "label": "Sering sangat lapar dan makan lebih banyak dari biasanya",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "GD Mandiri - Sering Haus",
+        "label": "Sering haus meski sudah banyak minum",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "GD Mandiri - BB Turun",
+        "label": "Berat badan tetap turun meski nafsu makan meningkat",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "GD Mandiri - Keluarga Diabetes",
+        "label": "Orang tua/saudara kandung pernah didiagnosis kencing manis",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m_mchat",
+    "kind": "Mandiri",
+    "title": "M-CHAT - Penapisan",
+    "fields": [
+      {
+        "key": "Mandiri - M-CHAT Penapisan 1",
+        "label": "Satu atau lebih kondisi (interaksi, bahasa/bicara, perilaku berulang)",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_tumbuh",
+    "kind": "Nakes",
+    "title": "Skrining Pertumbuhan",
+    "fields": [
+      {
+        "key": "Nakes - Berat Badan",
+        "label": "Berat Badan",
+        "type": "number",
+        "options": null
+      },
+      {
+        "key": "Nakes - Tinggi Badan",
+        "label": "Tinggi Badan",
+        "type": "number",
+        "options": null
+      },
+      {
+        "key": "Nakes - Posisi Pengukuran",
+        "label": "Posisi Pengukuran",
+        "type": "select",
+        "options": [
+          "Berdiri",
+          "Telentang"
+        ]
+      },
+      {
+        "key": "Nakes - Lingkar Kepala",
+        "label": "Status Lingkar Kepala",
+        "type": "select",
+        "options": [
+          "Makrosefali",
+          "Normal",
+          "Mikrosefali"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_kpsp",
+    "kind": "Nakes",
+    "title": "KPSP",
+    "fields": [
+      {
+        "key": "Nakes - KPSP",
+        "label": "Hasil KPSP",
+        "type": "select",
+        "options": [
+          "Sesuai usia",
+          "Meragukan",
+          "Curiga penyimpangan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_penapisan",
+    "kind": "Nakes",
+    "title": "Penapisan KMPE dan GPPH",
+    "fields": [
+      {
+        "key": "Nakes - Penapisan KMPE GPPH 1",
+        "label": "Pertanyaan 1 (Pemeriksaan lanjutan / Normal)",
+        "type": "select",
+        "options": [
+          "Pemeriksaan lanjutan",
+          "Normal"
+        ]
+      },
+      {
+        "key": "Nakes - Penapisan KMPE GPPH 2",
+        "label": "Pertanyaan 2",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_kmpe",
+    "kind": "Nakes",
+    "title": "KMPE (bila terindikasi)",
+    "fields": [
+      {
+        "key": "Nakes - KMPE",
+        "label": "Jawaban \"Ya\"",
+        "type": "select",
+        "options": [
+          "Tidak ada Ya",
+          "1 Ya",
+          "2 Ya"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_gpph",
+    "kind": "Nakes",
+    "title": "GPPH (bila ada indikasi)",
+    "fields": [
+      {
+        "key": "Nakes - GPPH",
+        "label": "Nilai total",
+        "type": "select",
+        "options": [
+          "<13",
+          "<13 pemeriksa ragu",
+          ">=13"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_telinga_mata",
+    "kind": "Nakes",
+    "title": "Skrining Telinga dan Mata",
+    "fields": [
+      {
+        "key": "Nakes - Daya Dengar",
+        "label": "Daya dengar",
+        "type": "select",
+        "options": [
+          "Sesuai umur",
+          "Ada kemungkinan penyimpangan"
+        ]
+      },
+      {
+        "key": "Nakes - Daya Lihat",
+        "label": "Daya lihat",
+        "type": "select",
+        "options": [
+          "Baik",
+          "Kurang"
+        ]
+      },
+      {
+        "key": "Nakes - Serumen Impaksi",
+        "label": "Serumen impaksi",
+        "type": "select",
+        "options": [
+          "Ada",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "Nakes - Infeksi Telinga",
+        "label": "Infeksi telinga",
+        "type": "select",
+        "options": [
+          "Ada",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "Nakes - Kelainan Mata",
+        "label": "Kelainan mata",
+        "type": "select",
+        "options": [
+          "Normal",
+          "Curiga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_gula",
+    "kind": "Nakes",
+    "title": "Gula Darah Anak",
+    "fields": [
+      {
+        "key": "Nakes - Gula Darah Pernah Diabetes",
+        "label": "Pernah diabetes",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "Nakes - GDS",
+        "label": "Gula Darah Sewaktu (GDS)",
+        "type": "number",
+        "options": null
+      }
+    ]
+  },
+  {
+    "id": "n_gigi",
+    "kind": "Nakes",
+    "title": "Gigi Anak",
+    "fields": [
+      {
+        "key": "Nakes - Karies Gigi",
+        "label": "Jumlah karies",
+        "type": "select",
+        "options": [
+          "Tidak ada",
+          "1",
+          "2",
+          "3",
+          ">3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_tb_risiko",
+    "kind": "Nakes",
+    "title": "Faktor Risiko dan X-Ray TB (1-9 th)",
+    "fields": [
+      {
+        "key": "Nakes - TB Batuk",
+        "label": "Batuk",
+        "type": "select",
+        "options": [
+          "Ya >2 minggu",
+          "Ya <2 minggu",
+          "Tidak batuk"
+        ]
+      },
+      {
+        "key": "Nakes - TB BB Turun",
+        "label": "Berat badan turun / tidak naik",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "Nakes - TB Demam",
+        "label": "Demam",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "Nakes - TB Lesu",
+        "label": "Lesu / malaise",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "Nakes - TB KGB",
+        "label": "Pembesaran KGB",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "Nakes - TB Radiografi",
+        "label": "Dilakukan pemeriksaan radiografi toraks",
+        "type": "select",
+        "options": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "key": "Nakes - TB Hasil Rontgen",
+        "label": "Hasil rontgen (foto toraks)",
+        "type": "select",
+        "options": [
+          "Normal",
+          "Abnormal TBC",
+          "Abnormal non TBC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_tb_anak",
+    "kind": "Nakes",
+    "title": "Pemeriksaan Tuberkulosis (Anak)",
+    "fields": [
+      {
+        "key": "Nakes - TB Anak Kontak",
+        "label": "Riwayat kontak TBC",
+        "type": "select",
+        "options": [
+          "Riwayat kontak serumah",
+          "Riwayat kontak erat",
+          "Tidak ada",
+          "Tidak diketahui"
+        ]
+      },
+      {
+        "key": "Nakes - TB Anak Metode",
+        "label": "Metode pemeriksaan",
+        "type": "select",
+        "options": [
+          "TCM",
+          "BTA",
+          "NPOC",
+          "Skoring Anak",
+          "Tidak dilakukan"
+        ]
+      },
+      {
+        "key": "Nakes - TB Anak Hasil TCM",
+        "label": "Hasil pemeriksaan TCM",
+        "type": "select",
+        "options": [
+          "Mtb not detected (Neg)",
+          "Mtb detected, Rif resistance not detected (Rif Sen)",
+          "Mtb detected, Rif resistance detected (Rif Res)",
+          "MTB detected, Rif Resistance Indeterminate (Rif Indet)",
+          "Invalid",
+          "Error",
+          "No result"
+        ]
+      },
+      {
+        "key": "Nakes - TB Anak Hasil BTA",
+        "label": "Hasil pemeriksaan BTA",
+        "type": "select",
+        "options": [
+          "Negatif",
+          "Positif"
+        ]
+      },
+      {
+        "key": "Nakes - TB Anak Hasil NPOC",
+        "label": "Hasil pemeriksaan NPOC",
+        "type": "select",
+        "options": [
+          "Negatif",
+          "Positif"
+        ]
+      },
+      {
+        "key": "Nakes - TB Anak Skoring",
+        "label": "Skoring Anak",
+        "type": "select",
+        "options": [
+          "Skor <6",
+          "Skor >=6"
+        ]
+      },
+      {
+        "key": "Nakes - TB Anak Tes Infeksi",
+        "label": "Hasil Tes Infeksi TB",
+        "type": "select",
+        "options": [
+          "Positif",
+          "Negatif"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_kusta",
+    "kind": "Nakes",
+    "title": "Kusta",
+    "fields": [
+      {
+        "key": "Nakes - Kusta",
+        "label": "Hasil skrining kusta",
+        "type": "select",
+        "options": [
+          "Kusta",
+          "Bukan kusta",
+          "Meragukan",
+          "Tidak Ada"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_frambusia",
+    "kind": "Nakes",
+    "title": "Frambusia (daerah endemis)",
+    "fields": [
+      {
+        "key": "Nakes - Frambusia",
+        "label": "Hasil skrining frambusia",
+        "type": "select",
+        "options": [
+          "Suspek frambusia",
+          "Bukan frambusia",
+          "Tidak Ada"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n_skabies",
+    "kind": "Nakes",
+    "title": "Skabies",
+    "fields": [
+      {
+        "key": "Nakes - Skabies",
+        "label": "Hasil skrining skabies",
+        "type": "select",
+        "options": [
+          "Skabies",
+          "Meragukan",
+          "Bukan Skabies",
+          "Tidak Ada"
+        ]
+      }
+    ]
+  }
+]

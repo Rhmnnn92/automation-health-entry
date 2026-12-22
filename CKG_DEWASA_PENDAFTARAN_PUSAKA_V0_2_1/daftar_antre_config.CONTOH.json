@@ -1,0 +1,7 @@
+{
+  "url": "https://pusaka-pagerageung.com",
+  "token": "",
+  "port": 9333,
+  "detik": 30,
+  "bridge_sekolah": "http://127.0.0.1:3219"
+}

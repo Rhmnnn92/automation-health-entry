@@ -1,0 +1,100 @@
+{
+  "inputNative": [
+    {
+      "tag": "INPUT",
+      "id": "searchNik",
+      "name": "",
+      "type": "text",
+      "placeholder": "Masukkan nomor tiket",
+      "nilaiProperti": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "id": "nik",
+      "name": "NIK",
+      "type": "text",
+      "placeholder": "Masukkan NIK",
+      "nilaiProperti": "3206380107750204",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "id": "tidak-punya-nik",
+      "name": "noNik",
+      "type": "checkbox",
+      "placeholder": "",
+      "tercentang": false,
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "id": "Nama Lengkap",
+      "name": "Nama",
+      "type": "text",
+      "placeholder": "Masukkan nama lengkap",
+      "nilaiProperti": "Nana",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "id": "No Whatsapp",
+      "name": "Nomor Whatsapp",
+      "type": "text",
+      "placeholder": "Masukkan nomor whatsapp",
+      "nilaiProperti": "85352069656",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "id": "noWali",
+      "name": "noWali",
+      "type": "checkbox",
+      "placeholder": "",
+      "tercentang": false,
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "id": "nik wali",
+      "name": "NIK wali",
+      "type": "text",
+      "placeholder": "Masukkan NIK Wali",
+      "nilaiProperti": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "id": "Nama Lengkap",
+      "name": "Nama Lengkap Wali",
+      "type": "text",
+      "placeholder": "Masukkan Nama Lengkap",
+      "nilaiProperti": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "id": "No whatsapp",
+      "name": "Nomor whatsapp",
+      "type": "text",
+      "placeholder": "Masukkan nomor whatsapp",
+      "nilaiProperti": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "id": "phone-sama",
+      "name": "Nomor sama dengan peserta",
+      "type": "checkbox",
+      "placeholder": "",
+      "tercentang": false,
+      "disabled": false
+    }
+  ],
+  "tanggalLahirCustom": [
+    "Tanggal Lahir * 01 Jul 1965",
+    "Tanggal Lahir * Pilih Tanggal Lahir"
+  ],
+  "jenisKelaminCustom": [],
+  "modalTextMentah": "CKG Umum\nCKG Sekolah\nTatalaksana\nKlaster 2\nKlaster 3\nKlaster 4\nGanti Password\nKetentuan umum dan Kebijakan privasi\nPusat Bantuan\nKeluar\nFeby Renaldi Adiwijaya\nPuskesmas Pagerageung\nCek Kesehatan Gratis\nCek Kesehatan Gratis > Cari/Daftarkan Individu\nCari/Daftarkan Individu\nPetugas dapat melakukan pencarian individu yang sudah mendaftar melalui SSM/WhatsApp atau registrasi langsung di ASIK.\n19 Des 2026\nNomor Tiket\nData Individu Terdaftar\nCetak QR Screening\nDaftar Baru\nNo\n\t\nTanggal Pemeriksaan\n\t\nNama Peserta\n\t\nTanggal Lahir\n\t\nJenis Kelamin\n\t\nAksi\n\t\nNomor WhatsApp Peserta\n\t\nNomor WhatsApp Wali\n\n1\t19 Des 2026\t\nDiki Zulpikar\n\t11 Sep 2000\tLaki-Laki\t\nSudah Terdaftar\n085352069656\t\n2\t19 Des 2026\t\nTati Sumiati\n\t08 Okt 1973\tPerempuan\t\nSudah Terdaftar\n085352069656\t\nMenampilkan 1-2 dari 2 data\n<\n1\n>\nFormulir Pendaftaran\nPastikan isi data sesuai dengan KTP/KK.\nIsi identitas\nSilakan lengkapi data peserta dan wali (jika diperlukan).\nNama yang diisi harus sama persis dengan Kartu Tanda Penduduk (KTP)\nLihat Petunjuk Pengisian Nama\nData Peserta\nNIK *\n16/16\nCek NIK\nTidak punya NIK\nNama Lengkap *\nTanggal Lahir *\n01 Jul 1965\nJenis Kelamin *\nLaki-laki\nNo. Whatsapp Aktif *\n+62\nInformasi terkait Cek Kesehatan Gratis akan dikirim ke nomor ini.\nIsi Data Wali\nPengisian data wali wajib bagi peserta balita dan yang tidak memiliki NIK, serta dianjurkan bagi peserta lansia.\nDaftarkan tanpa data wali\nLakukan pendaftaran peserta tanpa mengisi data wali\nNIK *\n0/16\nNama Lengkap *\nTanggal Lahir *\nPilih Tanggal Lahir\nJenis Kelamin *\nLaki-laki\nNo. Whatsapp Wali *\n+62\nNomor sama dengan peserta\nTanggal Pemeriksaan\nDes\n2026\nMin\nSen\nSel\nRab\nKam\nJum\nSab\n29\n30\n1\n0\n2\n0\n3\n0\n4\n0\n5\n0\n6\n0\n7\n0\n8\n0\n9\n0\n10\n0\n11\n0\n12\n0\n13\n0\n14\n0\n15\n0\n16\n0\n17\n0\n18\n0\n19\n500\n20\n500\n21\n500\n22\n500\n23\n500\n24\n500\n25\n500\n26\n500\n27\n500\n28\n500\n29\n500\n30\n500\n31\n500\nSelanjutnya"
+}

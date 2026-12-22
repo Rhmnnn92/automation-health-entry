@@ -1,0 +1,9 @@
+URL: chrome-error://chromewebdata/
+
+This site can’t be reached
+
+form.kemkes.go.id’s DNS address could not be found. Diagnosing the problem.
+
+Try running Windows Network Diagnostics.
+DNS_PROBE_STARTED
+Reload

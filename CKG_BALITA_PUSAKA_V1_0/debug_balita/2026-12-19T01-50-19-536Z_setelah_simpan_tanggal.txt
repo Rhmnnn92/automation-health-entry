@@ -1,0 +1,154 @@
+URL: https://sehatindonesiaku.kemkes.go.id/ckg-pelayanan/detail-pemeriksaan?_d=eyJlIjoiSWpPdjJjYytiRUxPRzFuYjl4MzR0b3B0b3ZRMlhiMEFWVjd1ai9ZbjZXMnlrTktYb0xFWXdHMGRBcnZMNVkzM1lSWVVCZVh2aUJHdXRrS2VONGxUc1NXenNpR1JVeEt0TDVXQVNLRFhldHJRNnQ4PSIsIml2IjoiRlEwTW42S2dxdmNUN2lsTSIsImVrIjoibit6MGlFT05HT3lWR2d4UkpYME9STDRVendXb1RaZkhacnBUZEM0eXRUU1djUTNzNWhQYkt2WVRkTWpQdUZPdVBaRG5ZY2VDeGVOUm1xZW9SNU1paDVSMU9icFhPRmRFa29kWU9yZlF6YXdKUWxyMk42bFp1bjUvUzJJaWlraENvNzRONHh3bjhoUno1U1p6U2R1ZmxibDRSRXFuRkhHODYydGs3WGp0Nks1L3k5OEVxcUxOdE9qRTNZNEZidVRlZlVmcWFqTTFUODVLZ0JuRUxNSEFiOHVxcThkN3hTVWxnK3NFc1JUaHpDNWoybVBsUGJvbCtzRGE5MFhBME45U1N4aGRySTVpWTlKTjFXY0hIUEN0NmFvZVpNbElNWXV3T1o5cit0R0EzRWw0QU12bFNXeHoxU2p0YVc0TWlFQXpINDNRU1ZHUXAvT293M2Nrcmk2a2JRPT0iLCJrIjoiWDR3MHF3U0otLSJ9
+
+CKG Umum
+CKG Sekolah
+Tatalaksana
+Klaster 2
+Klaster 3
+Klaster 4
+Ganti Password
+Ketentuan umum dan Kebijakan privasi
+Pusat Bantuan
+Keluar
+Feby Renaldi Adiwijaya
+Puskesmas Pagerageung
+Cek Kesehatan Gratis
+Belum Pemeriksaan
+Mulai Pemeriksaan
+Mulai Tatalaksana
+
+Anda sedang melakukan pelayanan sebagai Puskesmas di Puskesmas Pagerageung. 
+
+Konfirmasi Tanggal Pemeriksaan
+Konfirmasi tanggal pemerikaan sebelum mulai input data.
+Des
+2026
+Min
+Sen
+Sel
+Rab
+Kam
+Jum
+Sab
+29
+30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+Kembali
+Simpan
+Memproses data..
+HAFSYA RASILA
+Detail Data
+NIK
+3206386005220001
+Tanggal Lahir
+20 Mei 2022
+Umur Saat Pemeriksaan
+4 Tahun, 4 Bulan, 1 Hari
+Jenis Kelamin
+Perempuan
+Nama Ibu/Wali
+ELIS MULYANI
+Nomor Tiket
+B6K-2PM
+Pemeriksaan Mandiri
+Version 1.1.0
+Jumlah Pemeriksaan (0/3)
+Layanan
+	
+Status
+	
+Aksi
+
+Status Imunisasi Rutin Balita		
+Input Data
+
+Faktor Risiko Gula Darah Anak		
+Input Data
+
+Demografi Anak		
+Input Data
+Pelayanan oleh Nakes
+Version 1.1.0
+Kirim Rapor (0/1)
+Lihat Rapor
+Panduan Pemeriksaan
+(0/13)
+Layanan
+Status
+Aksi
+Skrining Telinga dan Mata - Balita dan Anak Prasekolah
+Skrining Telinga dan Mata - Balita dan Anak Prasekolah
+Belum Pemeriksaan
+Input Data
+Layanan Penyakit Tropis Terabaikan
+Pemeriksaan Penyakit Kusta
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Penyakit Frambusia (untuk daerah endemis atau berisiko frambusia)
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Penyakit Skabies
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Gula Darah Anak
+Pemeriksaan Gula Darah Anak
+Belum Pemeriksaan
+Input Data
+Skrining Pertumbuhan - Balita dan Anak Prasekolah 1- 5 Tahun
+Skrining Pertumbuhan - Balita dan Anak Prasekolah 1-5 Tahun
+Belum Pemeriksaan
+Input Data
+Skrining Perkembangan Balita 3-6 Tahun
+Kuesioner Pra Skrining Perkembangan (KPSP)
+Belum Pemeriksaan
+Input Data
+Penapisan KMPE dan GPPH
+Belum Pemeriksaan
+Input Data
+Kuesioner Masalah Perilaku dan Emosional (KMPE) - Jika terindikasi memiliki masalah perilaku dan emosi
+Belum Pemeriksaan
+Input Data
+Kuesioner Gangguan Pemusatan Perhatian dan Hiperaktivitas (GPPH) - bila ada indikasi
+Belum Pemeriksaan
+Input Data
+Skrining Gigi - Anak
+Pemeriksaan Gigi - Anak
+Belum Pemeriksaan
+Input Data
+Tuberkulosis - Skrining Nakes Anak 1-9 tahun
+Faktor Risiko dan Skrining X-Ray TB (Anak 1-9 tahun)
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Tuberkulosis (Anak)
+Belum Pemeriksaan
+Input Data

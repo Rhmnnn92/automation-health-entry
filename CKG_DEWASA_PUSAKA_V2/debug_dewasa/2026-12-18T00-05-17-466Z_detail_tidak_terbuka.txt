@@ -1,0 +1,65 @@
+URL: https://sehatindonesiaku.kemkes.go.id/ckg-pelayanan
+
+TAB:
+https://sehatindonesiaku.kemkes.go.id/ckg-pelayanan
+
+CKG Umum
+CKG Sekolah
+Tatalaksana
+Klaster 2
+Klaster 3
+Klaster 4
+Ganti Password
+Ketentuan umum dan Kebijakan privasi
+Pusat Bantuan
+Keluar
+Feby Renaldi Adiwijaya
+Puskesmas Pagerageung
+Cek Kesehatan Gratis
+Cek Kesehatan Gratis > Pelayanan
+
+Anda sedang melakukan pelayanan sebagai Puskesmas di Puskesmas Pagerageung. Atur Pelayanan
+
+Pelayanan
+Catat pelayanan Cek Kesehatan Gratis pada hari ini atau riwayat pelayanan yang belum selesai dicatat.
+Daftar Individu
+Nomor Tiket
+7/7
+Belum Pemeriksaan
+Sedang Pemeriksaan 1
+Selesai Pemeriksaan
+No
+	
+Nama
+	
+Tanggal Lahir
+	
+Nomor Tiket
+	
+Nama Wali
+	
+Unit Pelayanan
+	
+Pemeriksaan Mandiri
+	
+Pelayanan
+	
+Pemeriksaan
+	
+Rapor
+	
+Aksi
+
+1	Dxxx Wxxx	xx xxx 1997	5TK-648	-	Pagerageung	
+Belum Dilakukan
+	
+Sedang Pemeriksaan
+	
+Mulai
+	
+Lihat
+	
+Menampilkan 1-1 dari 1 data
+<
+1
+>

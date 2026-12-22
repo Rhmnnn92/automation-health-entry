@@ -1,0 +1,126 @@
+URL: https://sehatindonesiaku.kemkes.go.id/ckg-pelayanan/detail-pemeriksaan?_d=eyJlIjoicWtqTW9ROFFtcFpxbS9kOE9ScEdmMldBd0x3VmRUMHY0SlBoNWNYbTAxMEh0ZkUrSFI3a2U5NWkrVHNaMDM4bkhtQU9ZVmt1MVQ1Tk50ZFVUV0pqR095MVM1UXpRVW1wdXEzYlRZUFBDUktEeVprPSIsIml2IjoiYnBtOEEyZzVOQ2U5R09LaiIsImVrIjoiM3hTS2xZNkhhL2NPMElHbDlyd1hhRTBVaGxKL3JPdzBNMG5DaFRUWm1ZSVJ5SU5OVlFiaFZ4eDJzKytKeFE5NmhxVlVVZVRKQ1AvUmJqTVhUZ2l5UGhMRzFXMmV5UlEvK3dNaEJIQ1ZVSk0zcnFhRXcxTlo4MUNuZy9nU0hLc2NGNTFuNy9qNlFPd1ZBWGhYMThRK1EyeWJIcklIRnFjYUsxL0xsK0pXTXR4TWN3Z0s5dG5Nc1JTWk5MQURURVkweTQ1R1J3WGMrTkVEVWZYaEN3NzYyZXhyV3BTQUd2YUVCRlhpVW1KNTEyOFRybnRLV0dPKytxMHc2TWVjSy9QZjZZMS9DZlZFcjE5M0FzcUh5dGtHSFM3UmNzeEx6TzJTdjExQzZqSlZDWS9nQ0JaTzlOYlJwaEV5eUJhSlYwalpLSTRka0tjMzNIcmtXYkFBajdjUlRRPT0iLCJrIjoicm14eS1zWkxvSyJ9-98sec11-rowfrm000028
+
+CKG Umum
+CKG Sekolah
+Tatalaksana
+Klaster 2
+Klaster 3
+Klaster 4
+Ganti Password
+Ketentuan umum dan Kebijakan privasi
+Pusat Bantuan
+Keluar
+Feby Renaldi Adiwijaya
+Puskesmas Pagerageung
+Cek Kesehatan Gratis
+Belum Pemeriksaan
+Mulai Pemeriksaan
+Mulai Tatalaksana
+
+Anda sedang melakukan pelayanan sebagai Puskesmas di Puskesmas Pagerageung. 
+
+BADRU JAMAL
+Detail Data
+NIK
+3206361501890001
+Tanggal Lahir
+15 Januari 1989
+Umur Saat Pemeriksaan
+37 Tahun, 9 Bulan, 3 Hari
+Jenis Kelamin
+Laki-laki
+Nama Ibu/Wali
+-
+Nomor Tiket
+GD8-S87
+Pemeriksaan Mandiri
+Version 1.1.0
+Jumlah Pemeriksaan (6/6)
+Layanan
+	
+Status
+	
+Aksi
+
+Demografi Dewasa Laki-Laki		
+Input Data
+
+Tingkat Aktivitas Fisik		
+Input Data
+
+Hasil Perilaku Merokok		
+Input Data
+
+Faktor Risiko TB - Mandiri		
+Input Data
+
+Kesehatan Jiwa Dewasa		
+Input Data
+
+Faktor Risiko Hati		
+Input Data
+Pelayanan oleh Nakes
+Version 1.1.0
+Kirim Rapor (0/1)
+Lihat Rapor
+Panduan Pemeriksaan
+(0/16)
+Layanan
+Status
+Aksi
+Pemeriksaan Kadar CO (Tatalaksana Merokok)
+Pemeriksaan Kadar CO (Hanya Diisi Apabila Merokok atau Terpapar Asap Rokok)
+Belum Pemeriksaan
+Input Data
+Layanan Penyakit Tropis Terabaikan
+Pemeriksaan Penyakit Kusta
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Penyakit Frambusia (untuk daerah endemis atau berisiko frambusia)
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Penyakit Skabies
+Belum Pemeriksaan
+Input Data
+Tuberkulosis - Skrining Nakes Dewasa & Lansia
+Faktor Risiko dan Skrining X-Ray TB (Dewasa & Lansia)
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Tuberkulosis (Dewasa & Lansia)
+Belum Pemeriksaan
+Input Data
+Skrining Gigi - Dewasa >=25 tahun
+Skrining Karies dan Gigi Hilang
+Belum Pemeriksaan
+Input Data
+Skrining Penyakit Periodontal
+Belum Pemeriksaan
+Input Data
+Skrining Telinga dan Mata (18-39 tahun)
+Skrining Telinga dan Mata (18-39 tahun)
+Belum Pemeriksaan
+Input Data
+Skrining Gizi, Tekanan Darah, dan Gula Darah Laki-laki
+Gizi (BB - TB - Lingkar Perut) Laki-laki
+Belum Pemeriksaan
+Input Data
+Tekanan Darah Dewasa Lansia
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Gula Darah Dewasa Lansia
+Belum Pemeriksaan
+Input Data
+Skrining Laboratorium Hepatitis dan Fibrosis/Sirosis
+Pemeriksaan Hepatitis
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Fibrosis/Sirosis Hati
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Calon Pengantin Laki-laki
+Pemeriksaan HIV
+Belum Pemeriksaan
+Input Data
+Pemeriksaan Sifilis
+Belum Pemeriksaan
+Input Data

@@ -1,0 +1,27 @@
+const { pilihOpsi } = require('./cocok_opsi');
+const cek = (k, v, opsi, harap) => {
+  const i = pilihOpsi(k, v, opsi);
+  console.log(i === harap ? 'OK  ' : 'GAGAL', k, '|', v, '->', opsi[i]);
+  if (i !== harap) process.exitCode = 1;
+};
+cek('Nakes - KMPE', 'Tidak ada Ya', ['Tidak ada jawaban ‘Ya’', 'Ada 1 jawaban ‘Ya’', 'Ada 2 jawaban ‘Ya’'], 0);
+cek('Nakes - KMPE', '2 Ya', ['Tidak ada jawaban ‘Ya’', 'Ada 1 jawaban ‘Ya’', 'Ada 2 jawaban ‘Ya’'], 2);
+cek('Nakes - TB Batuk', 'Tidak batuk', ['Ya, lebih dari 2 minggu', 'Ya, kurang dari 2 minggu', 'Tidak batuk'], 2);
+cek('Nakes - TB Batuk', 'Ya <2 minggu', ['Ya, lebih dari 2 minggu', 'Ya, kurang dari 2 minggu', 'Tidak batuk'], 1);
+cek('Nakes - Serumen Impaksi', 'Tidak', ['Tidak ada serumen impaksi', 'Ada serumen impaksi'], 0);
+cek('Nakes - Serumen Impaksi', 'Ada', ['Tidak ada serumen impaksi', 'Ada serumen impaksi'], 1);
+cek('Nakes - Daya Lihat', 'Baik', ['Daya lihat anak baik (visus >6/12 atau >6/60)', 'Daya lihat anak kurang (visus <6/12 atau <6/60)'], 0);
+cek('Nakes - KPSP', 'Sesuai usia', ['Perkembangan sesuai usia', 'Perkembangan meragukan', 'Curiga adanya penyimpangan'], 0);
+cek('Nakes - KPSP', 'Curiga penyimpangan', ['Perkembangan sesuai usia', 'Perkembangan meragukan', 'Curiga adanya penyimpangan'], 2);
+cek('Nakes - Kusta', 'Tidak Ada', ['Kusta', 'Bukan kusta', 'Meragukan', 'Tidak ada'], 3);
+cek('Nakes - Kusta', 'Kusta', ['Kusta', 'Bukan kusta', 'Meragukan', 'Tidak ada'], 0);
+cek('Nakes - Skabies', 'Skabies', ['Skabies', 'Meragukan', 'Bukan Skabies', 'Tidak Ada'], 0);
+cek('Nakes - Karies Gigi', '>3', ['Tidak ada', '1', '2', '3', '> 3'], 4);
+cek('Nakes - Karies Gigi', '1', ['Tidak ada', '1', '2', '3', '>3'], 1);
+cek('Nakes - TB Anak Metode', 'Tidak dilakukan', ['TCM', 'BTA', 'NPOC', 'Skoring Anak', 'Tidak dilakukan'], 4);
+cek('GD Mandiri - Sering Lapar', 'Tidak', ['Iya', 'Tidak'], 1);
+cek('GD Mandiri - Sering Lapar', 'Ya', ['Iya', 'Tidak'], 0);
+cek('Nakes - GPPH', '<13', ['Nilai <13', 'Nilai <13, pemeriksa ragu', 'Nilai >=13'], 0);
+cek('Nakes - GPPH', '>=13', ['Nilai <13', 'Nilai <13, pemeriksa ragu', 'Nilai ≥13'], 2);
+cek('Nakes - Penapisan KMPE GPPH 1', 'Normal', ['Pemeriksaan lanjutan', 'Normal'], 1);
+cek('Nakes - TB Anak Hasil TCM', 'Mtb not detected (Neg)', ['Mtb not detected (Neg)', 'Invalid'], 0);

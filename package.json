@@ -1,0 +1,10 @@
+{
+  "name": "ckg_bot_modular",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.48.0",
+    "xlsx": "^0.18.5"
+  }
+}

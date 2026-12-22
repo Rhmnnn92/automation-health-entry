@@ -1,0 +1,10 @@
+PEMASANGAN BOT DI LAPTOP BARU
+1. Extract folder ini (klik kanan zip > Extract All). Taruh mis. di C:\ckg_bot_modular_MODULAR
+2. Install Node.js (versi LTS) dari nodejs.org bila belum ada.
+3. Buka PowerShell di folder ini, jalankan satu per satu:
+     npm install
+     npx playwright install chromium
+4. Buat file .env (salin dari .env.CONTOH) di folder ini, isi akun CKG laptop ini sendiri.
+   Jangan kirim isi .env ke siapa pun.
+5. Jalankan bot dari folder masing-masing, mis.:
+     node CKG_BALITA_PUSAKA_V1_0\bridge_balita.js
